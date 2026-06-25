@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langgraph
+openai
+python-dotenv
+faiss-cpu
+pydantic
+beautifulsoup4
+requests
+streamlit
+wikipedia
